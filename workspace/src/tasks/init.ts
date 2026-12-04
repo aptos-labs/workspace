@@ -19,14 +19,16 @@ export const init = async (result: PromptResult) => {
   );
 };
 
-const REQUIRED_PEER_DEPENDENCIES = { "@aptos-labs/ts-sdk": "^1.33.0" };
-const REQUIRED_DEV_DEPENDENCIES = { chai: "^4.5.0" };
+const REQUIRED_PEER_DEPENDENCIES = { "@aptos-labs/ts-sdk": "^8.0.0" };
+const REQUIRED_DEV_DEPENDENCIES: Record<string, string> = {
+  "@aptos-labs/aptos-cli": "^3.0.0",
+  chai: "^4.5.0",
+};
 
 const getDevDependenciesToInstallCommand = async (
   result: PromptResult
 ): Promise<string[]> => {
   if (result.language === "ts") {
-    REQUIRED_DEV_DEPENDENCIES["@aptos-labs/aptos-cli"] = "^1.0.2";
     REQUIRED_DEV_DEPENDENCIES["@types/chai"] = "4";
     REQUIRED_DEV_DEPENDENCIES["@types/mocha"] = "^10.0.7";
     REQUIRED_DEV_DEPENDENCIES["typescript"] = "^5.7.3";

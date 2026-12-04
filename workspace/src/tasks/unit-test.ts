@@ -1,4 +1,4 @@
-import { Move } from "@aptos-labs/ts-sdk/dist/common/cli/index.js";
+import { Move } from "@aptos-labs/ts-sdk/cli";
 import fs from "fs";
 import toml from "toml";
 import { findMovePackageFolderPath } from "../internal/utils/findMovePackageFolderPath";

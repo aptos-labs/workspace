@@ -36,10 +36,14 @@
     "semver": "^7.5.8"
   },
   "peerDependencies": {
-    "@aptos-labs/ts-sdk": ">=1.30.0",
+    "@aptos-labs/aptos-cli": "^3.0.0",
+    "@aptos-labs/ts-sdk": ">=7.0.0",
     "chai": "^4.0.0"
   },
   "peerDependenciesMeta": {
+    "@aptos-labs/aptos-cli": {
+      "optional": false
+    },
     "@aptos-labs/ts-sdk": {
       "optional": false
     },
@@ -48,7 +52,8 @@
     }
   },
   "devDependencies": {
-    "@aptos-labs/ts-sdk": "^6.3.1",
+    "@aptos-labs/aptos-cli": "^3.0.0",
+    "@aptos-labs/ts-sdk": "^8.0.0",
     "@types/chai": "^4.2.0",
     "@types/find-up": "^2.1.1",
     "@types/fs-extra": "^5.1.0",
