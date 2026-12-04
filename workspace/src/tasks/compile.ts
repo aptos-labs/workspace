@@ -1,5 +1,5 @@
 import { AccountAddressInput, AccountAddress } from "@aptos-labs/ts-sdk";
-import { Move } from "@aptos-labs/ts-sdk/dist/common/cli/index.js";
+import { Move } from "@aptos-labs/ts-sdk/cli";
 import {
   getUserConfigContractDir,
   getUserConfigVerbose,

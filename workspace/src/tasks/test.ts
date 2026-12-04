@@ -32,7 +32,7 @@ async function checkAptosVersion(): Promise<void> {
         return reject(
           new Error(
             "Failed to run pnpm exec aptos, have you installed it properly?\n" +
-            "If your project uses `yarn`, you need to run `yarn add --dev @aptos-labs/ts-sdk`.\n" +
+            "If your project uses `yarn`, you need to run `yarn add --dev @aptos-labs/aptos-cli`.\n" +
             "If your project uses `pnpm`, you need to run `pnpm add -D @aptos-labs/aptos-cli`."
           )
         );

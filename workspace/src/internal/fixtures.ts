@@ -1,7 +1,5 @@
 export async function mochaGlobalSetup() {
-  const { LocalNode, Move } = await import(
-    "@aptos-labs/ts-sdk/dist/common/cli/index.js"
-  );
+  const { LocalNode } = await import("@aptos-labs/ts-sdk/cli");
   const localNode = new LocalNode();
   try {
     await localNode.run();
