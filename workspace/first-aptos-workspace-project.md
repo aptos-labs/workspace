@@ -162,7 +162,7 @@ The generated integration test (`tests/my-first-test.ts`) demonstrates how you c
 
 - Uses [mocha](https://mochajs.org/#getting-started) as the test framework, which should be familiar to most TS/JS developers.
 - Provides a **fully functional Aptos client** via the global variable **`workspace`**, allowing interactions with the test network.
-    - Supports all features available in the [Aptos TypeScript SDK](https://aptos-labs.github.io/aptos-ts-sdk/@aptos-labs/ts-sdk-1.33.2/classes/Aptos.html).
+    - Supports all features available in the [Aptos TypeScript SDK](https://aptos-labs.github.io/aptos-ts-sdk/@aptos-labs/ts-sdk-latest/classes/Aptos.html).
 
 # Next Steps 🚀
 

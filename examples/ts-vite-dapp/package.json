@@ -16,8 +16,8 @@
     "check": "biome check --write ."
   },
   "dependencies": {
-    "@aptos-labs/ts-sdk": "^5.2.1",
-    "@aptos-labs/wallet-adapter-react": "^3.5.0",
+    "@aptos-labs/ts-sdk": "^8.0.2",
+    "@aptos-labs/wallet-adapter-react": "^10.0.1",
     "@radix-ui/react-checkbox": "^1.1.1",
     "@radix-ui/react-collapsible": "^1.1.0",
     "@radix-ui/react-dialog": "^1.1.1",

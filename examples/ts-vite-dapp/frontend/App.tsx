@@ -91,7 +91,7 @@ function App() {
 
     // build a newTaskToPush objct into our local state
     const newTaskToPush = {
-      address: account.address,
+      address: account.address.toString(),
       completed: false,
       content: newTask,
       task_id: latestId + "",

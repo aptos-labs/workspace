@@ -19,7 +19,7 @@ export const init = async (result: PromptResult) => {
   );
 };
 
-const REQUIRED_PEER_DEPENDENCIES = { "@aptos-labs/ts-sdk": "^8.0.0" };
+const REQUIRED_PEER_DEPENDENCIES = { "@aptos-labs/ts-sdk": "^8.0.2" };
 const REQUIRED_DEV_DEPENDENCIES: Record<string, string> = {
   "@aptos-labs/aptos-cli": "^3.0.0",
   chai: "^4.5.0",
