@@ -33,7 +33,7 @@
     "toml": "^5.0.1",
     "tree-kill": "1.2.2",
     "tsconfig-paths": "^4.2.0",
-    "semver": "^7.5.8"
+    "semver": "^7.8.6"
   },
   "peerDependencies": {
     "@aptos-labs/aptos-cli": "^3.0.0",
